@@ -28,12 +28,6 @@
 <p>Parses a job description, finds matching public LinkedIn profiles through the Brave Search API and ranks each candidate 0–10 with a reason.</p>
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" /></p>
 </td>
-<td width="50%" valign="top">
-<h3>🎓 <a href="https://github.com/Tkayops/vop-lms-Supabase">vop-lms-Supabase</a></h3>
-<b>Learning management system</b>
-<p>Courses, learners and content on a Supabase backend with a lightweight web frontend.</p>
-<p><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /></p>
-</td>
 </tr>
 </table>
 
