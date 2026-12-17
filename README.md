@@ -25,8 +25,8 @@
 <td width="50%" valign="top">
 <h3>🎯 <a href="https://github.com/Tkayops/Agent00">Agent00</a></h3>
 <b>AI candidate-to-job matcher</b>
-<p>Scrapes candidate profiles, parses job descriptions and ranks the best fits with semantic analysis and hiring history.</p>
-<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/NLP-6E40C9?style=flat-square" alt="NLP" /> <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" /></p>
+<p>Parses a job description, finds matching public LinkedIn profiles through the Brave Search API and ranks each candidate 0–10 with a reason.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" /></p>
 </td>
 <td width="50%" valign="top">
 <h3>🎓 <a href="https://github.com/Tkayops/vop-lms-Supabase">vop-lms-Supabase</a></h3>
