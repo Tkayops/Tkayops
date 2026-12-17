@@ -6,20 +6,61 @@
 
 ## Featured projects
 
-| Project | What it does | Stack |
-|---|---|---|
-| [**scrawl-ocr**](https://github.com/Tkayops/scrawl-ocr) | Reads messy handwriting and clinical forms entirely offline. Returns text, fields, tables and typed values (dates, doses, BP). Web UI included. | Python, TrOCR, SimpleHTR, RapidOCR, ClinicalBERT |
-| [**gari-garage-saas**](https://github.com/Tkayops/gari-garage-saas) | Garage management for Nairobi: digital job cards, itemised customer approval, stock ledger, M-Pesa codes, VAT/eTIMS-ready invoices, per-garage tenant isolation. | Python, SQL, Docker |
-| [**Agent00**](https://github.com/Tkayops/Agent00) | Matches candidates to job descriptions: scrapes profiles, parses job details and ranks fit with semantic analysis. | Python, NLP |
-| [**vop-lms-Supabase**](https://github.com/Tkayops/vop-lms-Supabase) | Learning management system with a Supabase backend. | Supabase, JavaScript, HTML |
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>✍️ <a href="https://github.com/Tkayops/scrawl-ocr">scrawl-ocr</a></h3>
+<b>Offline OCR for messy handwriting and clinical forms</b>
+<p>Turns scans, photos and PDFs into text, <code>Label: value</code> fields, tables and typed values such as dates, doses and blood pressure. Runs fully on CPU, nothing leaves the machine.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/TrOCR-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="TrOCR" /> <img src="https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX" /></p>
+</td>
+<td width="50%" valign="top">
+<h3>🚗 <a href="https://github.com/Tkayops/gari-garage-saas">gari-garage-saas</a></h3>
+<b>Garage management SaaS for Nairobi</b>
+<p>Digital job cards, customer quote approval by link, an auditable stock ledger, M-Pesa codes and VAT/eTIMS-ready invoices. Multi-tenant with role-based access.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white" alt="SQLite" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>🎯 <a href="https://github.com/Tkayops/Agent00">Agent00</a></h3>
+<b>AI candidate-to-job matcher</b>
+<p>Scrapes candidate profiles, parses job descriptions and ranks the best fits with semantic analysis and hiring history.</p>
+<p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/NLP-6E40C9?style=flat-square" alt="NLP" /> <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" /></p>
+</td>
+<td width="50%" valign="top">
+<h3>🎓 <a href="https://github.com/Tkayops/vop-lms-Supabase">vop-lms-Supabase</a></h3>
+<b>Learning management system</b>
+<p>Courses, learners and content on a Supabase backend with a lightweight web frontend.</p>
+<p><img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" alt="HTML5" /></p>
+</td>
+</tr>
+</table>
 
 ## What I work with
 
-**Languages:** Python · TypeScript · JavaScript · Dart · SQL
-**Backend:** FastAPI · Flask · Node.js/Express · PostgreSQL · MongoDB · Supabase · Firebase
-**AI/ML:** PyTorch · Hugging Face Transformers · OCR pipelines · local LLMs
-**DevSecOps:** Docker · Kubernetes · Linux · GitHub Actions · AWS · Google Cloud
-**Frontend/mobile:** React · Tailwind · Flutter
+<table>
+<tr>
+<td><b>💻 Languages</b></td>
+<td><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" /> <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="SQL" /></td>
+</tr>
+<tr>
+<td><b>⚙️ Backend & data</b></td>
+<td><img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" alt="Flask" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" alt="Supabase" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" alt="Firebase" /></td>
+</tr>
+<tr>
+<td><b>🤖 AI / ML</b></td>
+<td><img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black" alt="Hugging Face" /> <img src="https://img.shields.io/badge/ONNX%20Runtime-005CED?style=flat-square&logo=onnx&logoColor=white" alt="ONNX Runtime" /> <img src="https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" /> <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter" /></td>
+</tr>
+<tr>
+<td><b>🔐 DevSecOps & cloud</b></td>
+<td><img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" /> <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square" alt="AWS" /> <img src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white" alt="Google Cloud" /></td>
+</tr>
+<tr>
+<td><b>📱 Frontend & mobile</b></td>
+<td><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" alt="React" /> <img src="https://img.shields.io/badge/Tailwind%20CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" /></td>
+</tr>
+</table>
 
 ## Right now
 
@@ -27,6 +68,5 @@
 - Deepening Kubernetes cluster management and supply-chain security
 
 <p>
-  <img height="150" src="https://github-readme-stats.vercel.app/api?username=Tkayops&show_icons=true&count_private=true&hide_border=true&theme=transparent" alt="GitHub stats" />
-  <img height="150" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tkayops&layout=compact&langs_count=6&hide_border=true&theme=transparent" alt="Top languages" />
+  <img height="140" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Tkayops&layout=compact&langs_count=6&hide=html,css&hide_border=true&theme=transparent" alt="Top languages" />
 </p>
