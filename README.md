@@ -28,6 +28,12 @@
 <p>Parses a job description, finds matching public LinkedIn profiles through the Brave Search API and ranks each candidate 0–10 with a reason.</p>
 <p><img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Mistral-FA520F?style=flat-square&logo=mistralai&logoColor=white" alt="Mistral" /></p>
 </td>
+<td width="50%" valign="top">
+<h3>🌐 <a href="https://github.com/Tkayops/portfolio">portfolio</a></h3>
+<b>This portfolio: <a href="https://ochiengbruce.tech">ochiengbruce.tech</a></b>
+<p>Scroll-driven site with project case studies, shipped by a GitHub Actions pipeline: CodeQL, gitleaks and Trivy scans, then a locked-down SSH deploy to a hardened, non-root container.</p>
+<p><img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/GSAP-88CE02?style=flat-square&logo=greensock&logoColor=black" alt="GSAP" /></p>
+</td>
 </tr>
 </table>
 
